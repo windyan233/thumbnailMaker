@@ -1,5 +1,5 @@
 ## ThumbnailMaker 
-ThumbnailMaker is an AI thumbnail maker built to help creators turn video ideas into click-worthy thumbnails in seconds. Instead of giving you one generic design, it helps you find the strongest visual hook for your content and generate multiple directions you can actually test.
+ThumbnailMaker is an AI thumbnail maker built to help creators turn video ideas into click-worthy thumbnails in seconds. Instead of giving you one generic design, it helps you find the strongest visual hook for your content and generate multiple directions you can actually test.Official website: https://thumbnail-maker.com
 
 ## Product features:
 - Generates 3 distinct thumbnail directions for each video based on different click strategies
